@@ -10,7 +10,7 @@ project:
   url: https://github.com/bmc-compuware/ispw-sync-local
   releaseGroup:
     name: AMI-DevX-Code-Pipeline
-    release: "1.0.0"
+    release: "26.3.01"
 
 vendoredDependencies:
   licenseScanPathFilters:
